@@ -1,0 +1,135 @@
+.loan-banner{
+	
+	  border: #E0E0E0 1px solid;
+    border-radius: 3px;
+    padding: 30px;
+    text-align: center;
+	background-color:#ffffff;
+	
+}
+.loan-container{
+	padding: 5px 0px 4px 0px;
+    background-color: #ffffff;
+	
+}
+#frm-mobile-verification {
+    border: #E0E0E0 1px solid;
+    border-radius: 3px;
+    padding: 30px;
+    text-align: center;
+	background-color:#ffffff;
+	
+}
+
+.form-heading {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+	text-align:center;
+	font-weight: bold;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+.form-input {
+    padding: 10px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 3px;
+    border: #E0E0E0 1px solid;
+}
+
+.btnSubmit {
+    background: #4cb7ff;
+    padding: 8px 20px;
+    border: #47abef 1px solid;
+    border-radius: 3px;
+    width: 100%;
+    color: #FFF;
+}
+
+
+.error {
+    color: #483333;
+    padding: 10px;
+    background: #ffbcbc;
+    border: #efb0b0 1px solid;
+    border-radius: 3px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    width: 350px;
+    display:none;
+    box-sizing: border-box;
+}
+
+.success {
+    color: #483333;
+    padding: 10px 20px;
+    background: #cff9b5;
+    border: #bce4a3 1px solid;
+    border-radius: 3px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    width: 350px;
+    display:none;
+    box-sizing: border-box;
+}
+
+.btnVerify {
+    background: #4CAF50;
+    padding: 8px 20px;
+    border: #449e48 1px solid;
+    border-radius: 3px;
+    width: 100%;
+    color: #FFF;
+}
+
+
+/* Main form css */
+.form-loan input, .form-loan textarea {
+  position:relative;
+  height:20px;
+  width:95%;
+  padding:18px 12px 18px 12px; 
+  margin-top:10px;
+  background:#ffffff;
+  border-radius:0px;
+ border: #E0E0E0 1px solid;
+}
+.form-lable {
+   padding: 18px 20px;
+    width: 100%;
+}
+ .form-loan-input {
+   padding: 10px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 3px;
+    border: #E0E0E0 1px solid;
+}
+
+.form-loan textarea {
+  height:200px;
+  resize:yes;
+}
+
+/*.error {
+	color: white;
+	display: none;
+}*/
+
+#ajaxsuccess {
+	color: #fda056;
+  font-size:18px;
+  font-weight:bold;
+	width: 100%;
+	display: none;
+  clear:both;
+}
+.clear{
+	clear:both;}
+	
+
+
+/* end css */
